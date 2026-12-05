@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>👋 Hi, I'm Feba Bobby George, a computer science student who mainly works in Python. I enjoy writing clean, readable code and solving problems one small step at a time. My repos include coursework, side projects, and experiments as I keep building my skills. If you'd like to collaborate, give feedback, or just say hello, feel free to open an issue or reach out. 📫 [email/LinkedIn].</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
